@@ -1,6 +1,6 @@
-# SA Body of Work Generator
+# Hack the Agent - Promotion Document Generator
 
-A comprehensive full-stack application that automates the generation of promotion documentation for Solutions Architects (SAs) by integrating with multiple data sources including Quip, Salesforce, Marshal, and AI services.
+A comprehensive full-stack application that automates the generation of promotion documentation by integrating with multiple data sources including Quip, Salesforce, and Marshal.
 
 ## 🚀 Overview
 
@@ -8,7 +8,7 @@ The SA Body of Work Generator streamlines the process of creating detailed promo
 
 - **Automatically extracting content** from Quip documents using Atlas Core
 - **Fetching customer engagement data** from Salesforce and Marshal
-- **Generating structured content** using AI services 
+- **Generating structured content** using Bedrock 
 - **Providing a modern web interface** for document generation and management
 - **Supporting multiple templates** for different promotion levels
 
@@ -40,7 +40,7 @@ This project follows a modern full-stack architecture:
 
 ### Backend (Flask)
 - **RESTful API**: Clean API endpoints for frontend integration
-- **Multi-Source Integration**: Quip, Salesforce, Marshal, and AI services
+- **Multi-Source Integration**: Quip, Salesforce, and Marshal
 - **AI-Powered Content Generation**: Automated content creation using AI services
 - **Error Handling**: Comprehensive error handling and logging
 - **Health Monitoring**: Service health checks and status endpoints
@@ -156,7 +156,7 @@ NEXT_PUBLIC_API_BASE_URL=http://localhost:8080
 - Monitor real-time progress as the system:
   - Extracts content from Quip documents
   - Fetches data from Salesforce/Marshal (if enabled)
-  - Generates AI-powered content using AI services
+  - Generates AI-powered content using Bedrock
   - Compiles the final document
 
 ### 3. Review and Export
@@ -308,7 +308,7 @@ gunicorn -w 4 -b 0.0.0.0:5000 app:app
    - Verify cloud credentials are configured correctly
 
 3. **AI Service Access Issues**
-   - Ensure proper cloud permissions for AI services
+   - Ensure proper cloud permissions for AI services (i.e. Amazon Bedrock)
    - Check region configuration
    - Verify AI model access
 
